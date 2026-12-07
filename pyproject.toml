@@ -41,7 +41,7 @@ dependencies = [
   "cf-xarray >=0.9.3",
   "click >=8.3.1",
   "climpred >=2.6.0",
-  "filelock >=3.14.0",
+  "filelock >=4.3.0",
   "h5netcdf",
   "h5py",
   "haversine >=2.8.0",
@@ -171,8 +171,8 @@ docs = [
   "sphinxcontrib-svg2pdfconverter >=1.2.3"
 ]
 tox = [
-  "tox >=4.52.0",
-  "tox-gh >=1.7.1"
+  "tox >=4.67.0",
+  "tox-gh >=1.9.0"
 ]
 dev = [
   # Development and testing tools
