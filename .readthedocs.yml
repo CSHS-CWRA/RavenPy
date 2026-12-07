@@ -13,10 +13,12 @@ sphinx:
   fail_on_warning: true
 
 build:
-  os: ubuntu-24.04
+  os: "ubuntu-26.04"
   tools:
-    python: "mambaforge-23.11"
+    python: "miniforge3-25.11"
   jobs:
+    post_create_environment:
+      - python -m pip install --group docs
     pre_build:
       - env SPHINX_APIDOC_OPTIONS="members,undoc-members,show-inheritance,noindex" sphinx-apidoc -o docs/apidoc --private --module-first src/ravenpy
       - sphinx-build -M gettext docs docs/_build

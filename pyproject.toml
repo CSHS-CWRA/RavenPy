@@ -1,99 +1,6 @@
 [build-system]
-requires = ["flit_core >=3.12.0,<4"]
+requires = ["flit_core >=4.0,<5.0"]
 build-backend = "flit_core.buildapi"
-
-[dependency-groups]
-lint = [
-  # Linting tools
-  "codespell >=2.4.2",
-  "deptry >=0.25.1",
-  "flake8 >=7.3.0",
-  "flake8-rst-docstrings >=0.4.0",
-  "mypy >=1.20.0",
-  "numpydoc >=1.10.0",
-  "pylint >=4.0.4",
-  "ruff >=0.15.9",
-  "vulture >=2.14",
-  "yamllint >=1.38.0"
-]
-io = [
-  "h5netcdf",
-  "h5py",
-  "pooch >=1.8.0",
-  "zarr"
-]
-test = [
-  # Base testing support
-  "coverage[toml] >=7.13.4",
-  "pooch >=1.8.0",
-  "nbval",
-  "netcdf4 >=1.7.2",
-  "pydap >=3.5.6",
-  "pytest >=9.0.2",
-  "pytest-cov >=7.0.0",
-  "pytest-xdist >=3.2.0",
-  { include-group = "io" }
-]
-notebooks = [
-  "birdhouse-birdy >=0.9.1",
-  "cairosvg >=2.6.0",
-  "cartopy >=0.23.0",
-  "clisops >=0.16.1",
-  "dask >=2024.8.1",
-  "gcsfs",
-  # Needed for notebooks/HydroShare_integration.ipynb
-  # See: https://github.com/CSHS-CWRA/RavenPy/pull/326
-  # "hsclient",
-  "intake >=2.0",
-  "intake-esm >=2023.07.07",
-  "intake-xarray >=2.0",
-  "ipykernel",
-  "ipyleaflet",
-  "ipython >=8.7.0",
-  "ipywidgets",
-  "jupyter-cache",
-  "jupyter_client",
-  "jupytext",
-  "pymetalink >=6.5.3",
-  "s3fs",
-  "salib",
-  "xesmf",
-  "xsdba >=0.4.0",
-  "xskillscore >=0.0.29",
-  { include-group = "io" }
-]
-docs = [
-  # Documentation and example support
-  "autodoc-pydantic >=2.1.0",
-  "ipykernel",
-  "ipython >=8.10.0",
-  "jupyter_client",
-  "matplotlib >=3.7.0",
-  "myst_nb",
-  "nbsphinx >=0.9.8",
-  "sphinx >=8.2.0",
-  "sphinx-click",
-  "sphinx-codeautolink >=0.16.2",
-  "sphinx-copybutton >=0.5.2",
-  "sphinx-rtd-theme >=1.0",
-  "sphinxcontrib-svg2pdfconverter >=1.2.3"
-]
-tox = [
-  "tox >=4.52.0",
-  "tox-gh >=1.7.1"
-]
-dev = [
-  # Development and testing tools
-  "bump-my-version >=1.3.0",
-  "pip >=26.0.1",
-  "prek >=0.3.0",
-  "watchdog >=6.0.0",
-  { include-group = "docs" },
-  { include-group = "lint" },
-  { include-group = "notebooks" },
-  { include-group = "test" },
-  { include-group = "tox" }
-]
 
 [project]
 name = "ravenpy"
@@ -105,7 +12,7 @@ maintainers = [
   { name = "Trevor James Smith", email = "smith.trevorj@ouranos.ca" }
 ]
 readme = { file = "README.rst", content-type = "text/x-rst" }
-requires-python = ">=3.10.0"
+requires-python = ">=3.11.0"
 keywords = ["raven", "raven-hydro", "hydrology", "gis", "analysis", "modelling"]
 license = "MIT"
 license-files = ["LICENSE"]
@@ -117,7 +24,6 @@ classifiers = [
   "Natural Language :: English",
   "Operating System :: OS Independent",
   "Programming Language :: Python :: 3 :: Only",
-  "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
@@ -186,6 +92,101 @@ ravenpy = "ravenpy.cli:main"
 "Source" = "https://github.com/CSHS-CWRA/RavenPy"
 "About CSHS-CWRA" = "https://cwra.org/en/"
 "About Ouranos" = "https://ouranos.ca/en/"
+
+[dependency-groups]
+lint = [
+  # Linting tools
+  "codespell >=2.4.3",
+  "deptry >=0.25.1",
+  "flake8 >=7.3.0",
+  "flake8-rst-docstrings >=0.4.0",
+  "mypy >=2.3.0",
+  "numpydoc >=1.10.0",
+  "pylint >=4.0.4",
+  "ruff >=0.16.3",
+  "vulture >=2.16",
+  "yamllint >=1.38.0"
+]
+io = [
+  "h5netcdf",
+  "h5py",
+  "pooch >=1.8.0",
+  "zarr"
+]
+test = [
+  # Base testing support
+  "coverage[toml] >=7.13.4",
+  "pooch >=1.8.0",
+  "nbval",
+  "netcdf4 >=1.7.2",
+  "pydap >=3.5.6",
+  "pytest >=9.0.2",
+  "pytest-cov >=7.0.0",
+  "pytest-xdist >=3.2.0",
+  { include-group = "io" }
+]
+notebooks = [
+  "birdhouse-birdy >=0.9.1",
+  "cairosvg >=2.6.0",
+  "cartopy >=0.23.0",
+  "clisops >=0.16.1",
+  "dask >=2024.8.1",
+  "gcsfs",
+  # Needed for notebooks/HydroShare_integration.ipynb
+  # See: https://github.com/CSHS-CWRA/RavenPy/pull/326
+  # "hsclient",
+  "intake >=2.0",
+  "intake-esm >=2023.07.07",
+  "intake-xarray >=2.0",
+  "ipykernel",
+  "ipyleaflet",
+  "ipython >=8.7.0",
+  "ipywidgets",
+  "jupyter-cache",
+  "jupyter_client",
+  "jupytext",
+  "pymetalink >=6.5.3",
+  "s3fs",
+  "salib",
+  "xesmf",
+  "xsdba >=0.4.0",
+  "xskillscore >=0.0.29",
+  { include-group = "io" }
+]
+docs = [
+  # Documentation and example support
+  "autodoc-pydantic >=2.1.0",
+  "ipykernel",
+  "ipython >=8.10.0",
+  "jupyter_client",
+  "matplotlib >=3.7.0",
+  "myst_nb",
+  "nbsphinx >=0.9.8",
+  "sphinx >=8.2.0",
+  "sphinx-autobuild >=2024.4.16",
+  "sphinx-click",
+  "sphinx-codeautolink >=0.16.2",
+  "sphinx-copybutton >=0.5.2",
+  "sphinx-rtd-theme >=1.0",
+  "sphinxcontrib-svg2pdfconverter >=1.2.3"
+]
+tox = [
+  "tox >=4.52.0",
+  "tox-gh >=1.7.1"
+]
+dev = [
+  # Development and testing tools
+  "bump-my-version >=1.5.1",
+  "flit >=4.0,<5.0",
+  "pip >=26.0.1",
+  "prek >=0.4.0",
+  "watchdog >=6.0.0",
+  { include-group = "docs" },
+  { include-group = "lint" },
+  { include-group = "notebooks" },
+  { include-group = "test" },
+  { include-group = "tox" }
+]
 
 [tool]
 
@@ -274,6 +275,9 @@ relative_files = true
 omit = ["tests/*.py"]
 source = ["ravenpy"]
 
+[tool.cruft]
+skip = []
+
 [tool.deptry]
 
 [tool.deptry.package_module_name_map]
@@ -291,22 +295,22 @@ include = [
   ".zenodo.json",
   "AUTHORS.rst",
   "CHANGELOG.rst",
+  "CITATION.cff",
+  "CODE_OF_CONDUCT.md",
   "CONTRIBUTING.rst",
   "LICENSE",
   "Makefile",
   "README.rst",
   "environment-dev.yml",
   "environment-rtd.yml",
-  "docs/_static/_images/*.gif",
-  "docs/_static/_images/*.jpg",
-  "docs/_static/_images/*.png",
-  "docs/_static/_images/*.rst",
+  "docs/_static/_images/logos/*.png",
   "docs/**/*.ipynb",
   "docs/**/*.md",
   "docs/**/*.rst",
   "docs/Makefile",
   "docs/conf.py",
   "docs/make.bat",
+  "pyproject.toml",
   "src/ravenpy/**/*.py",
   "src/ravenpy/data/**/*.csv",
   "src/ravenpy/data/**/*.zip",
@@ -319,7 +323,14 @@ include = [
 exclude = [
   "**/*.py[co]",
   "**/__pycache__",
-  ".*",
+  ".editorconfig",
+  ".flake8",
+  ".github",
+  ".gitignore",
+  ".pre-commit-config.yaml",
+  ".readthedocs.yml",
+  ".yamllit.yaml",
+  ".zizmor.yml",
   "docs/_build",
   "docs/apidoc/modules.rst",
   "docs/source/**/.ipynb_checkpoints",
@@ -335,7 +346,7 @@ disallow_any_generics = true
 files = "."
 follow_imports = "silent"
 no_implicit_reexport = false
-python_version = "3.10"
+python_version = "3.11"
 show_error_codes = true
 warn_no_return = true
 warn_redundant_casts = true
@@ -501,6 +512,9 @@ max-doc-length = 180
 
 [tool.ruff.lint.pydocstyle]
 convention = "numpy"
+
+[tool.tomlsort]
+sort_first = ["build-system", "project"]
 
 [tool.vulture]
 exclude = []
