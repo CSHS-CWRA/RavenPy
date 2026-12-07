@@ -5,7 +5,7 @@ filelock==4.3.3
 flit==4.2.0
 pip==26.2.2
 pydantic==2.12.5
-pylint==4.0.6
+pylint==4.0.9
 tomli==2.4.1
 tox-gh==1.9.5
 tox==4.67.21
