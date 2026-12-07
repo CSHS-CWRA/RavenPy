@@ -105,7 +105,7 @@ The sources for `RavenPy` can be obtained from the GitHub repo:
 
         .. code-block:: console
 
-            git clone git://github.com/CSHS-CWRA/ravenpy
+            git clone git://github.com/CSHS-CWRA/RavenPy
 
     * Download the `tarball <https://github.com/CSHS-CWRA/RavenPy/tarball/master>`_:
 

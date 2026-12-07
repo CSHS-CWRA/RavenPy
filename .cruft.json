@@ -1,6 +1,6 @@
 {
   "template": "https://github.com/Ouranosinc/cookiecutter-pypackage",
-  "commit": "cb8b26cb78a428f6ce447a0ab1b08c0c171ad5aa",
+  "commit": "a5cd53e57e2b2a56724bc6cb6ff25cc0af85073a",
   "context": {
     "cookiecutter": {
       "full_name": "David Huard",
@@ -19,10 +19,22 @@
       "command_line_interface": "Click",
       "create_author_file": "y",
       "open_source_license": "MIT license",
+      "ai_tools_policy": "Standard",
       "generated_with_cruft": "y",
       "__gh_slug": "https://github.com/CSHS-CWRA/RavenPy",
+      "_copy_without_render": [
+        ".github/workflows/auto-accept-ci-changes.yml",
+        ".github/workflows/cache-cleaner.yml",
+        ".github/workflows/codeql.yml",
+        ".github/workflows/dependency-review.yml",
+        ".github/workflows/label.yml",
+        ".github/workflows/publish-pypi.yml",
+        ".github/workflows/scorecard.yml",
+        ".github/workflows/tag-testpypi.yml",
+        ".github/workflows/workflow-warning.yml"
+      ],
       "_template": "https://github.com/Ouranosinc/cookiecutter-pypackage",
-      "_commit": "cb8b26cb78a428f6ce447a0ab1b08c0c171ad5aa"
+      "_commit": "a5cd53e57e2b2a56724bc6cb6ff25cc0af85073a"
     }
   },
   "directory": null,

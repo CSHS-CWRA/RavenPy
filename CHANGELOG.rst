@@ -2,19 +2,26 @@
 Changelog
 =========
 
-..
-    `Unreleased <https://github.com/CSHS-CWRA/RavenPy>`_ (latest)
-    -------------------------------------------------------------
 
-    Contributors:
+`Unreleased <https://github.com/CSHS-CWRA/RavenPy>`_ (latest)
+-------------------------------------------------------------
 
-    Changes
-    ^^^^^^^
-    * No change.
+Contributors: Trevor James Smith (:user:`Zeitsperre`).
 
-    Fixes
-    ^^^^^
-    * No change.
+Changes
+^^^^^^^
+* Dropped support for Python 3.10. (PR #636)
+* Added documentation and policy documents detailing acceptable AI contributions. (PR #636)
+* `xclim` has been temporarily pinned below v1.0 due to breaking API changes. (PR #636)
+
+Fixes
+^^^^^
+* Several URLs that were pointing to the wrong locations on GitHub have been fixed. (PR #636)
+
+Internal changes
+^^^^^^^^^^^^^^^^
+* The ``CHANGELOG.rst`` entries now hyperlink directly to the respective release pages on GitHub. (PR #636)
+* Documentation formatting is markedly improved. (PR #636)
 
 .. _changes_0.21.1:
 
@@ -168,8 +175,10 @@ Internal changes
 * `ravenpy` now requires `xclim>=0.57.0` and `xsdba` (v0.4.0+). (PR #511)
 * The `tests` folder no longer contains an `__init__.py` file and is no longer treated as a package. `pytest` fixtures from `emulators.py` are now directly imported into `conftest.py` for use in tests, and existing `pytest` fixtures have been modified to use the new `yangtze()` class for fetching testing data. (PR #513)
 
-v0.18.2 (2025-05-05)
---------------------
+.. _changes_0.18.2:
+
+`v0.18.2 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.18.2>`_ (2025-05-05)
+---------------------------------------------------------------------------
 
 New features
 ^^^^^^^^^^^^
@@ -178,8 +187,11 @@ New features
 * Tweak the `GridWeightExtractor` to support datasets from the Canadian River and Lake Hydrofabric. Allows setting the `routing_id_field` to `__INDEX__` in order to match HRU IDs. (PR #492).
 * Add support for `Recharge` process. (PR #492).
 
-v0.18.1 (2025-04-15)
---------------------
+
+.. _changes_0.18.1:
+
+`v0.18.1 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.18.1>`_ (2025-04-15)
+---------------------------------------------------------------------------
 
 New features
 ^^^^^^^^^^^^
@@ -195,8 +207,10 @@ Internal changes
 * More than 7500 DeprecationWarnings emitted during the testing suite have been addressed. Minimum supported `pydantic` has been raised to v2.11. (PR #487).
 * Regenerated the notebook outputs using newer version of `xclim`. (PR #484).
 
-v0.18.0 (2025-04-03)
---------------------
+.. _changes_0.18.0:
+
+`v0.18.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.18.0>`_ (2025-04-03)
+---------------------------------------------------------------------------
 
 New features
 ^^^^^^^^^^^^
@@ -225,8 +239,10 @@ Internal changes
 * Documentation version now supports showing hyphens in the version number. (PR #476)
 * Call signatures and docstrings of functions have been modified to be more precise for the expected variable type. (PR #476)
 
-v0.17.0 (2025-01-27)
---------------------
+.. _changes_0.17.0:
+
+`v0.17.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.17.0>`_ (2025-01-27)
+---------------------------------------------------------------------------
 
 * Updated the cookiecutter template to the latest commit and synchronized dependencies between PyPI and Anaconda recipes. (PR #427)
 * Updated `ts_fit_graph` logic for `matplotlib` >= 3.10.0 compatibility. (PR #434)
@@ -244,16 +260,20 @@ v0.17.0 (2025-01-27)
     * CodeQL workflow has been updated.
     * `pre-commit` hooks for `vulture` (finding dead code) and `zizmor` (finding security vulnerabilities) have been added.
 
-v0.16.1 (2024-12-05)
---------------------
+.. _changes_0.16.1:
+
+`v0.16.1 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.16.1>`_ (2024-12-05)
+---------------------------------------------------------------------------
 
 * Improved the HBV-EC emulator by reformatting some of the content (cosmetic changes), adding the spatial interpolation and the soil parameters for the TOPSOIL explicitly. (PR #410)
 * Add support for `pymbolic` > 2022.2 (PR #420)
 * Convert `SymConfig` to a dict to silence pydantic deprecation warnings (PR #420)
 * Drop support for Python 3.9 (PR #420)
 
-v0.16.0 (2024-10-18)
---------------------
+.. _changes_0.16.0:
+
+`v0.16.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.16.0>`_ (2024-10-18)
+---------------------------------------------------------------------------
 
 * Set base required `geopandas` to v1.0. (PR #394)
 * Removed the pin on `pyogrio` (set by `geopandas` now). (PR #394)
@@ -272,8 +292,10 @@ Internal changes
 * Improved the HBV-EC emulator by adding parameter information (name, definition, and Raven default values), fixed the variable name for the adiabatic temperature lapse rate, and added an alias for rain snow fraction to match other emulators. (PR #404 and #408)
 * Modified the `sphinx` configuration to better support SVG and to remove incompatible elements from the PDF build. (PR #407)
 
-v0.15.0 (2024-06-20)
---------------------
+.. _changes_0.15.0:
+
+`v0.15.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.15.0>`_ (2024-06-20)
+---------------------------------------------------------------------------
 
 * Pinned `pint` below version 0.24 due to a breaking change in their API. (PR #375)
 * Pinned `numpy` below v2.0.0 due to a breaking change in their API. (PR #378)
@@ -286,8 +308,10 @@ Internal changes
 * Drop the code formatting conventions for Python3.8, extend to Python3.11 and Python3.12. (PR #378)
 * Addresses a bunch of small warnings in the pytest output. (PR #378)
 
-v0.14.1 (2024-05-07)
---------------------
+.. _changes_0.14.1:
+
+`v0.14.1 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.14.1>`_ (2024-05-07)
+---------------------------------------------------------------------------
 
 * Upgraded `owslib` to `>=0.29.1`. (PR #358)
 * All operations that open NetCDF files or DAP links accept an `engine` argument. The default for all of these is `h5netcdf`. (PR #358)
@@ -303,8 +327,10 @@ Internal changes
 * Pinned `pyogrio` below v0.8.0 until `geopandas` supports it. (PR #363)
 * Updated linting dependencies to the latest versions. (PR #363)
 
-v0.14.0 (2024-03-13)
---------------------
+.. _changes_0.14.0:
+
+`v0.14.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.14.0>`_ (2024-03-13)
+---------------------------------------------------------------------------
 
 * Add support for new processes and methods added in Raven v3.8. (PR #335)
 * Add Interpolation command options. (PR #338)
@@ -324,8 +350,10 @@ Internal changes
 * Adjusted GitHub Workflows to test against Python 3.9, 3.10, 3.11, and 3.12. (PR #341, PR #343)
 * Updated the build-system requirements when testing with `tox` to use newer `setuptools` and `wheel` versions when building `gdal`. (PR #341)
 
-v0.13.0 (2024-01-10)
---------------------
+.. _changes_0.13.0:
+
+`v0.13.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.13.0>`_ (2024-01-10)
+---------------------------------------------------------------------------
 
 * Fixed problem with scalar elevation in netCDF files parsed with `nc_specs`. (issue #279, PR #323)
 * Added notebook on sensitivity analysis. (PR #320)
@@ -347,8 +375,10 @@ Internal changes
 * Removed some redundant `pytest` fixtures for running `emulators` tests.
 * `"session"`-scoped `pytest` fixtures used for hindcasting/forecasting are now always yielded and copied to new objects within tests.
 
-v0.12.3 (2023-10-02)
---------------------
+.. _changes_0.12.3:
+
+`v0.12.3 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.12.3>`_ (2023-10-02)
+---------------------------------------------------------------------------
 
 * `RavenPy` now uses `platformdirs` to write `raven_testing` to the user's cache directory. Dynamic paths are now used to cache data dependent on the user's operating system. Developers can now safely delete the `.raven_testing_data` folder in their home directory without affecting the functionality of `RavenPy`.
 * Updated `raven-hydro` to v0.2.4 to address CMake build issues.
@@ -367,8 +397,10 @@ Internal changes
         * `GEO_URL` is still supported for backward compatibility but may eventually be removed in a future release.
 * `RavenPy` has temporarily pinned `xarray` below v2023.9.0 due to incompatibilities with `xclim` v0.45.0`.
 
-v0.12.2 (2023-07-04)
---------------------
+.. _changes_0.12.2:
+
+`v0.12.2 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.12.2>`_ (2023-07-04)
+---------------------------------------------------------------------------
 
 This release is primarily a bugfix to address issues arising from dependencies.
 
@@ -382,8 +414,10 @@ Internal changes
 ^^^^^^^^^^^^^^^^
 * ``test_geoserver::test_select_hybas_ar_domain_point`` is now temporarily skipped when testing on MacOS due to a mysterious domain identification error.
 
-v0.12.1 (2023-06-01)
---------------------
+.. _changes_0.12.1:
+
+`v0.12.1 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.12.1>`_ (2023-06-01)
+---------------------------------------------------------------------------
 
 This release is largely a bugfix to better stabilize performance and enhance the documentation.
 
@@ -396,8 +430,10 @@ Internal changes
 * In order to prevent timeout and excessive memory usage, Jupyter notebooks have been adjusted to no longer run on ReadTheDocs. All notebooks have been updated to the latest RavenPy and remain tested against RavenPy externally.
 * Documentation built on ReadTheDocs is now set to `fail_on_warning`.
 
-v0.12.0 (2023-05-25)
---------------------
+.. _changes_0.12.0:
+
+`v0.12.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.12.0>`_ (2023-05-25)
+---------------------------------------------------------------------------
 
 This release includes major breaking changes. It completely overhauls how models are defined, and how to run
 simulations, and any code relying on the previous release will most likely break. Please check the documentation
@@ -417,8 +453,10 @@ Breaking changes
 * The build recipes no longer build on each other, so when installing the `dev` or `docs` recipe, you must also install the gis recipe.
 * Updated the GeoServer API calls to work with the GeoPandas v0.13.0.
 
-v0.11.0 (2023-02-16)
---------------------
+.. _changes_0.11.0:
+
+`v0.11.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.11.0>`_ (2023-02-16)
+---------------------------------------------------------------------------
 
 * Update RavenC executable to v3.6.
 * Update xclim library to v0.40.0.
@@ -427,15 +465,19 @@ v0.11.0 (2023-02-16)
 * Addressed warnings raised in conda-forge compilation due to badly-configured MANIFEST.in.
 * Update installation documentation to reflect most recent changes.
 
-v0.10.0 (2022-12-21)
---------------------
+.. _changes_0.10.0:
+
+`v0.10.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.10.0>`_ (2022-12-21)
+---------------------------------------------------------------------------
 
 * Update Raven executable to 3.5. Due to a bug in RavenC, simulations storing reservoir information to netCDF will fail. We expect this to be resolved in the next release. Note that we only test RavenPy with one Raven version. There is no guarantee it will work with other versions.
 * Relax geo test to avoid failures occurring due to GDAL 3.6.
 * Pin numpy below 1.24 (see https://github.com/numba/numba/issues/8615)
 
-v0.9.0 (2022-11-16)
--------------------
+.. _changes_0.9.0:
+
+`v0.9.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.9.0>`_ (2022-11-16)
+-------------------------------------------------------------------------
 
 Breaking changes
 ^^^^^^^^^^^^^^^^
@@ -463,13 +505,17 @@ New features
     - In order to target a specific branch of `Ouranosinc/raven-testdata` for data retrieval: `export MAIN_TESTDATA_BRANCH="my_branch"`
     - In order to fetch testing data using the user-set raven-testdata branch, pytest fixtures for `get_file` and `get_local_testdata` are now available for convenience
 
-v0.8.1 (2022-10-26)
--------------------
+.. _changes_0.8.1:
+
+`v0.8.1 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.8.1>`_ (2022-10-26)
+-------------------------------------------------------------------------
 
 * Undo change related to `suppress_output`, as it breaks multiple tests in raven. New `Raven._execute` method runs models but does not parse results.
 
-v0.8.0 (2022-10-04)
--------------------
+.. _changes_0.8.0:
+
+`v0.8.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.8.0>`_ (2022-10-04)
+-------------------------------------------------------------------------
 
 Breaking changes
 ^^^^^^^^^^^^^^^^
@@ -483,8 +529,10 @@ Breaking changes
 * Fixed issues with coverage reporting via tox and GitHub Actions
 * Add partial support for `:RedirectToFile` command, tested with GridWeights only.
 
-v0.7.8 (2022-01-14)
--------------------
+.. _changes_0.7.8:
+
+`v0.7.8 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.7.8>`_ (2022-01-14)
+-------------------------------------------------------------------------
 
 * Added functionalities in Data Assimilation utils and simplified tests.
 * Removed pin on setuptools.
@@ -492,13 +540,17 @@ v0.7.8 (2022-01-14)
 * Fixed issues related to GDAL version handling in conda-forge.
 * Updated jupyter notebooks.
 
-0.7.7 (2021-12-21)
-------------------
+.. _changes_0.7.7:
+
+`v0.7.7 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.7.7>`_ (2021-12-21)
+-------------------------------------------------------------------------
 
 * Updated internal shapely calls to remove deprecated ``.to_wkt()`` methods.
 
-0.7.6 (2021-12-20)
-------------------
+.. _changes_0.7.6:
+
+`v0.7.6 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.7.6>`_ (2021-12-20)
+-------------------------------------------------------------------------
 
 * Automate release pipeline to PyPI using GitHub CI actions.
 * Added coverage monitoring GitHub CI action.
@@ -507,55 +559,73 @@ v0.7.8 (2022-01-14)
 * Pinned owslib to 0.24.1 and above.
 * Circumvented a bug in GitHub CI that was causing tests to fail at collection stage.
 
-v0.7.5 (2021-09-10)
--------------------
+.. _changes_0.7.5:
+
+`v0.7.5 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.7.5>`_ (2021-09-10)
+-------------------------------------------------------------------------
 
 * Update test so that it works with xclim 0.29.
 
-v0.7.4 (2021-09-02)
--------------------
+.. _changes_0.7.4:
+
+`v0.7.4 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.7.4>`_ (2021-09-02)
+-------------------------------------------------------------------------
 
 * Pinned climpred below v2.1.6.
 
-v0.7.3 (2021-08-31)
--------------------
+.. _changes_0.7.3:
+
+`v0.7.3 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.7.3>`_ (2021-08-31)
+-------------------------------------------------------------------------
 
 * Pinned xclim below v0.29.
 
-v0.7.2 (2021-08-31)
--------------------
+.. _changes_0.7.2:
+
+`v0.7.2 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.7.2>`_ (2021-08-31)
+-------------------------------------------------------------------------
 
 * Update cruft.
 * Subclass ``derived_parameters`` in Ostrich emulators to avoid having to pass ``params``.
 
-v0.7.0 (2021-07-27)
--------------------
+.. _changes_0.7.0:
+
+`v0.7.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.7.0>`_ (2021-07-27)
+-------------------------------------------------------------------------
 
 * Add support for V2.1 of the Routing Product in ``ravenpy.extractors.routing_product``.
 * Add ``collect-subbasins-upstream-of-gauge`` CLI script.
 * Modify WFS request functions to use spatial filtering (``Intersects``) supplied by OWSLib.
 
-v0.6.0 (2021-07-14)
--------------------
+.. _changes_0.6.0:
+
+`v0.6.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.6.0>`_ (2021-07-14)
+-------------------------------------------------------------------------
 
 * Add support for EvaluationPeriod commands. Note that as a result of this, the model's ``diagnostics`` property contains one list per key, instead of a single scalar. Also note that for calibration, Ostrich will use the first period and the first evaluation metric.
 * Add ``SACSMA``, ``CANADIANSHIELD`` and ``HYPR`` model emulators.
 
-v0.5.2 (2021-05-25)
--------------------
+.. _changes_0.5.2:
+
+`v0.5.2 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.5.2>`_ (2021-05-25)
+-------------------------------------------------------------------------
 
 * Simplify RVC configuration logic.
 * Add ``ravenpy.utilities.testdata.file_md5_checksum`` (previously in ``xarray.tutorial``).
 
-v0.5.1 (2021-05-12)
--------------------
+.. _changes_0.5.1:
+
+`v0.5.1 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.5.1>`_ (2021-05-12)
+-------------------------------------------------------------------------
 
 * Some adjustments and bugfixes needed for RavenWPS.
 * Refactoring of some internal logic in ``ravenpy.config.rvs.RVT``.
 * Improvements to typing with the help of mypy.
 
-v0.5.0 (2021-04-30)
--------------------
+.. _changes_0.5.0:
+
+`v0.5.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.5.0>`_ (2021-04-30)
+-------------------------------------------------------------------------
 
 * Refactoring of the RV config subsystem:
 
@@ -565,16 +635,20 @@ v0.5.0 (2021-04-30)
 * The emulators have their own submodule: ``ravenpy.models.emulators``.
 * The "importers" have been renamed to "extractors" and they have their own submodule: ``ravenpy.extractors``.
 
-v0.4.2 (2021-04-14)
--------------------
+.. _changes_0.4.2:
+
+`v0.4.2 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.4.2>`_ (2021-04-14)
+-------------------------------------------------------------------------
 
 * Update to RavenC revision 318 to fix OPeNDAP access for StationForcing commands.
 * Fix grid_weights set to None by default.
 * Pass nc_index to ObservationData command.
 * Expose more cleanly RavenC errors and warnings.
 
-v0.4.1 (2021-04-13)
--------------------
+.. _changes_0.4.1:
+
+`v0.4.1 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.4.1>`_ (2021-04-13)
+-------------------------------------------------------------------------
 
 * Add notebook about hindcast verification skill.
 * Add notebook about routing capability.
@@ -582,8 +656,10 @@ v0.4.1 (2021-04-13)
 * Collect upstream watershed aggregation logic.
 * Fix RVC bug.
 
-v0.4.0 (2021-04-09)
--------------------
+.. _changes_0.4.0:
+
+`v0.4.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.4.0>`_ (2021-04-09)
+-------------------------------------------------------------------------
 
 This is an interim version making one step toward semi-distributed modeling support.
 Model configuration is still in flux and will be significantly modified with 0.5.
@@ -597,13 +673,17 @@ instead of simply passing area, latitude, longitude and elevation for a single H
 * Now supporting Python 3.7, 3.8, and 3.9.
 * Build testing for ``pip`` and ``conda``-based builds with GitHub CI.
 
-v0.3.1 (2021-04-06)
--------------------
+.. _changes_0.3.1:
+
+`v0.3.1 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.3.1>`_ (2021-04-06)
+-------------------------------------------------------------------------
 
 * Update external dependencies (Raven, OSTRICH) to facilitate Conda packaging.
 
-v0.3.0 (2021-03-11)
--------------------
+.. _changes_0.3.0:
+
+`v0.3.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.3.0>`_ (2021-03-11)
+-------------------------------------------------------------------------
 
 * Migration and refactoring of GIS and IO utilities (``utils.py``, ``utilities/gis.py``) from RavenWPS to RavenPy.
 * RavenPy can now be installed from PyPI without GIS dependencies (limited functionality).
@@ -612,49 +692,65 @@ v0.3.0 (2021-03-11)
 * Add the basis for a new routing emulator option (WIP).
 * Add climpred verification capabilities.
 
-v0.2.3 (2021-02-01)
--------------------
+.. _changes_0.2.3:
+
+`v0.2.3 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.2.3>`_ (2021-02-01)
+-------------------------------------------------------------------------
 
 * Regionalisation data is now part of the package.
 * Fix tests that were not using testdata properly.
 * Add tests for external dataset access.
 * ``utilities.testdata.get_local_testdata`` now raises an exception when it finds no dataset corresponding to the user pattern.
 
-v0.2.2 (2021-01-29)
--------------------
+.. _changes_0.2.2:
+
+`v0.2.2 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.2.2>`_ (2021-01-29)
+-------------------------------------------------------------------------
 
 * Set wcs.getCoverage timeout to 120 seconds.
 * Fix ``Raven.parse_results`` logic when no flow observations are present and no diagnostic file is created.
 * Fix ECCC test where input was cached and shadowed forecast input data.
 
-v0.2.1 (2021-01-28)
--------------------
+.. _changes_0.2.1:
+
+`v0.2.1 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.2.1>`_ (2021-01-28)
+-------------------------------------------------------------------------
 
 * Fix xarray caching bug in regionalization.
 
-v0.2.0 (2021-01-26)
--------------------
+.. _changes_0.2.0:
+
+`v0.2.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.2.0>`_ (2021-01-26)
+-------------------------------------------------------------------------
 
 * Refactoring of ``ravenpy.utilities.testdata`` functions.
 * Bump xclim to 0.23.
 
-v0.1.7 (2021-01-19)
--------------------
+.. _changes_0.1.7:
+
+`v0.1.7 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.1.7>`_ (2021-01-19)
+-------------------------------------------------------------------------
 
 * Fix xarray caching bug affecting climatological ESP forecasts (#33).
 * Fix deprecation issue with Fiona.
 
-v0.1.6 (2021-01-15)
--------------------
+.. _changes_0.1.6:
+
+`v0.1.6 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.1.6>`_ (2021-01-15)
+-------------------------------------------------------------------------
 
 * Correct installer bugs.
 
-v0.1.5 (2021-01-14)
--------------------
+.. _changes_0.1.5:
+
+`v0.1.5 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.1.5>`_ (2021-01-14)
+-------------------------------------------------------------------------
 
 * Release with docs.
 
-v0.1.0 (2020-12-20)
--------------------
+.. _changes_0.1.0:
+
+`v0.1.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.1.0>`_ (2020-12-20)
+-------------------------------------------------------------------------
 
 * First release on PyPI.
