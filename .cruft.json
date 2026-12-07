@@ -21,7 +21,7 @@
       "open_source_license": "MIT license",
       "ai_tools_policy": "Standard",
       "generated_with_cruft": "y",
-      "__gh_slug": "https://github.com/CSHS-CWRA/ravenpy",
+      "__gh_slug": "https://github.com/CSHS-CWRA/RavenPy",
       "_copy_without_render": [
         ".github/workflows/auto-accept-ci-changes.yml",
         ".github/workflows/cache-cleaner.yml",

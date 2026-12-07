@@ -6,7 +6,7 @@ Welcome to RavenPy's documentation!
 Need help?
 ^^^^^^^^^^
 
-* If you encounter any errors or problems with `RavenPy`, please let us know! Open an issue at the `GitHub main repository <https://github.com/CSHS-CWRA/ravenpy>`_.
+* If you encounter any errors or problems with `RavenPy`, please let us know! Open an issue at the `GitHub main repository <https://github.com/CSHS-CWRA/RavenPy>`_.
 * To be aware of changes in `RavenPy`, feel free to “watch” the GitHub repository. You can customize the watch function to notify you of new releases or more.
 
 Navigation

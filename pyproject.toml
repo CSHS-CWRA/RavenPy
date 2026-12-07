@@ -57,7 +57,7 @@ dependencies = [
   "spotpy >=1.6.1",
   "statsmodels >=0.14.2",
   "xarray >=2023.11.0,!=2024.10.0",
-  "xclim >=0.57.0"
+  "xclim >=0.57.0,<1.0"
 ]
 
 [project.optional-dependencies]
