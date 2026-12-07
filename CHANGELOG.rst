@@ -622,7 +622,7 @@ Breaking changes
 * Refactoring of some internal logic in ``ravenpy.config.rvs.RVT``.
 * Improvements to typing with the help of mypy.
 
-.. _changes_0.5.1:
+.. _changes_0.5.0:
 
 `v0.5.0 <https://github.com/CSHS-CWRA/RavenPy/tree/v0.5.0>`_ (2021-04-30)
 -------------------------------------------------------------------------
