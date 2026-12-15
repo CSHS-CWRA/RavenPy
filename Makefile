@@ -74,7 +74,7 @@ lint: install-lint ## check style
 	python -m numpydoc lint src/ravenpy/**.py
 	python -m vulture src/ravenpy tests
 	codespell src/ravenpy tests docs
-	python -m deptry src
+	python -m deptry src/ravenpy
 	python -m yamllint --config-file=.yamllint.yaml src/ravenpy
 
 test: install-test ## run tests quickly with the default Python
@@ -123,7 +123,7 @@ ifndef READTHEDOCS
 endif
 
 servedocs: autodoc-custom-index ## compile the docs watching for changes
-	watchmedo shell-command -p '*.rst' -c '$(MAKE) -C docs html' -R -D .
+	$(MAKE) -C docs livehtml
 
 ## Development targets:
 
@@ -137,7 +137,7 @@ release: dist ## package and upload a release
 install: clean ## install the package to the active Python's site-packages
 	python -m pip install --no-user .
 
-development: clean ## install the package to the active Python's site-packages
+dev: clean ## install the package to the active Python's site-packages for development
 	python -m pip install --group dev
 	python -m pip install --no-user --editable .[extras]
 	prek install

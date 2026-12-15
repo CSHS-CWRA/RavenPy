@@ -25,18 +25,19 @@ dependencies:
   - statsmodels >=0.14.2
   - typing-extensions
   - xarray >=2023.11.0,!=2024.10.0
-  - xclim >=0.57.0
+  - xclim >=0.57.0,<1.0
   - xsdba >=0.4.0
   - xskillscore >=0.0.29
-# Needed for notebooks/HydroShare_integration.ipynb
-# See: https://github.com/CSHS-CWRA/RavenPy/pull/326
-#  - "hsclient",
+  # Needed for notebooks/HydroShare_integration.ipynb
+  # See: https://github.com/CSHS-CWRA/RavenPy/pull/326
+  #  - "hsclient",
   # Docs support
   - autodoc-pydantic >=2.1.0
   - matplotlib-base >=3.7.0
   - myst-nb
   - nbsphinx >=0.9.8
   - sphinx >=8.2.0
+  - sphinx-autobuild >=2024.4.16
   - sphinx-click
   - sphinx-codeautolink >=0.16.2
   - sphinx-copybutton >=0.5.2

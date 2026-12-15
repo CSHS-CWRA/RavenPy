@@ -9,7 +9,7 @@ RavenPy |logo|
 +----------------------------+-----------------------------------------------------+
 | Open Source                | |license| |ossf-score| |zenodo|                     |
 +----------------------------+-----------------------------------------------------+
-| Coding Standards           | |ruff| |ossf-bp| |prek| |pre-commit-ci|             |
+| Coding Standards           | |ruff| |ossf-bp| |prek| |pre-commit-ci| |zizmor|    |
 +----------------------------+-----------------------------------------------------+
 | Development Status         | |status| |build| |coveralls|                        |
 +----------------------------+-----------------------------------------------------+
@@ -83,6 +83,11 @@ This package was created with Cookiecutter_ and the `Ouranosinc/cookiecutter-pyp
         :target: https://github.com/CSHS-CWRA/RavenPy
         :alt: RavenPy Logo
 
+..
+        .. |mypy| image:: https://www.mypy-lang.org/static/mypy_badge.svg
+                :target: https://mypy-lang.org/
+                :alt: mypy
+
 .. |ossf-bp| image:: https://bestpractices.coreinfrastructure.org/projects/10064/badge
         :target: https://bestpractices.coreinfrastructure.org/projects/10064
         :alt: Open Source Security Foundation Best Practices
@@ -118,3 +123,7 @@ This package was created with Cookiecutter_ and the `Ouranosinc/cookiecutter-pyp
 .. |zenodo| image:: https://zenodo.org/badge/DOI/10.5281/zenodo.7972347.svg
         :target: https://doi.org/10.5281/zenodo.7972347
         :alt: DOI
+
+.. |zizmor| image:: https://img.shields.io/badge/%F0%9F%8C%88-zizmor-white?labelColor=white
+        :target: https://zizmor.sh/
+        :alt: zizmor

@@ -3,7 +3,7 @@ channels:
   - conda-forge
   - nodefaults
 dependencies:
-  - python >=3.10,<3.15
+  - python >=3.11,<3.15
   - raven-hydro >=4.12.1,<5.0
   # - libgcc  # for mixing raven-hydro from PyPI with conda environments
   - cftime >=1.4.1
@@ -27,34 +27,34 @@ dependencies:
   - statsmodels >=0.14.2
   - typing_extensions
   - xarray >=2023.11.0,!=2024.10.0
-  - xclim >=0.57.0
+  - xclim >=0.57.0,<1.0
   - xesmf
   - xsdba >=0.4.0
   - xskillscore >=0.0.29
   - zarr
   # Dev tools and testing
   - pip >=26.0.1
-  - bump-my-version >=1.3.0
+  - bump-my-version >=1.5.1
   - click >=8.3.1
-  - codespell >=2.4.2
+  - codespell >=2.4.3
   - coverage >=7.5.0
   - deptry >=0.25.1
   - filelock >=3.14.0
   - flake8 >=7.3.0
   - flake8-rst-docstrings >=0.4.0
-  - flit >=3.11.0,<4.0
-  - mypy >=1.20.0
+  - flit >=4.0,<5.0
+  - mypy >=2.3.0
   - numpydoc >=1.10.0
   - pooch >=1.8.0
-  - prek >=0.3.0
-  - pylint >=4.0.4
+  - prek >=0.4.0
+  - pylint >=4.0.9
   - pytest >=9.0.2
   - pytest-cov >=7.0.0
   - pytest-xdist >=3.2.0
-  - ruff >=0.15.9
-  - tox >=4.52.0
-  - tox-gh >=1.7.1
-  - vulture >=2.14
+  - ruff >=0.16.3
+  - tox >=4.67.0
+  - tox-gh >=1.9.0
+  - vulture >=2.16
   - watchdog >=6.0.0
   # GIS support
   - fiona >=1.9.0
@@ -82,5 +82,5 @@ dependencies:
   - pymetalink >=6.5.3
   - s3fs
   - salib
-# Needed for notebooks/Managing_Jupyter_Environments.ipynb
+  # Needed for notebooks/Managing_Jupyter_Environments.ipynb
   - seaborn

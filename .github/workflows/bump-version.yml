@@ -13,15 +13,15 @@ on:
     paths-ignore:
       - .cruft.json
       - .editorconfig
-      - .github/**.yml
+      - .github/**/*.yml
+      - .github/*.txt
+      - .github/*.in
       - .gitignore
       - .pre-commit-config.yaml
       - .yamllint.yaml
       - .zenodo.json
       - AUTHORS.rst
       - CHANGELOG.rst
-      - CI/**.in
-      - CI/**.txt
       - CITATION.cff
       - CODE_OF_CONDUCT.md
       - CONTRIBUTING.rst
@@ -69,7 +69,7 @@ jobs:
           persist-credentials: false
           fetch-depth: 0
 
-      - name: Set up Python3
+      - name: Set up Python${{ matrix.python-version }}
         uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         with:
           python-version: ${{ matrix.python-version }}
@@ -81,7 +81,7 @@ jobs:
 
       - name: Install CI libraries
         run: |
-          python -m pip install --require-hashes -r CI/requirements_ci.txt
+          python -m pip install --require-hashes -r .github/requirements_ci.txt
 
       - name: Conditional Bump Version
         run: |
