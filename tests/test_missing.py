@@ -1,4 +1,3 @@
-import logging
 import os
 import pathlib
 import shutil
@@ -51,7 +50,7 @@ class TestMissing:
         # Now the tool should be "missing"
         # if running from tox in a conda environment, the raven binary is likely to be present
         if os.environ.get("CONDA_PREFIX") and os.environ.get("TOX"):
-            logging.info("Running in a development conda environment with tox. Raven is expected to be present.")
+            pytest.skip(reason="Running in a development conda environment with tox. Raven binary will likely be present.")
         else:
             assert shutil.which("raven") is None
 
